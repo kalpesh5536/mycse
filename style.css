@@ -1,0 +1,76 @@
+/* Global Styling */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Page Title */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* Grid Layout */
+.bookmark-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Each Box */
+.bookmark-box {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+.bookmark-box:hover {
+    transform: translateY(-5px);
+}
+
+/* Section Title */
+.bookmark-box h2 {
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    color: #444;
+}
+
+/* List */
+.bookmark-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.bookmark-box li {
+    margin: 10px 0;
+}
+
+/* Links styled like buttons */
+.bookmark-box a {
+    display: block;
+    text-decoration: none;
+    font-size: 1rem;
+    color: #fff;
+    background: #4e54c8;
+    padding: 12px;
+    border-radius: 30px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.bookmark-box a:hover {
+    background: #8f94fb;
+    transform: scale(1.05);
+}
+
+.bookmark-box a:active {
+    transform: scale(0.95);
+}
